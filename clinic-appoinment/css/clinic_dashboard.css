@@ -1,0 +1,76 @@
+#body{
+    padding: 60px;
+    background-color: whitesmoke;
+}
+#tittle{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+#tittle p{
+    padding: 5px;
+    background-color: white;
+    border-radius: 20px;
+    
+}
+.box{
+    border-radius: 20px;
+    padding-left: 25px;
+    padding-top: 30px;
+}
+.box h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 70px;
+    font-weight: bold;
+}
+#appoinment_details{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    height: 200px;
+    
+}
+#today_appoinmnt{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#one{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: gainsboro;
+    padding: 10px;
+    border-radius: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    }
+    #one:hover{
+        border: 2px solid teal;
+    }
+.btns{
+    background-color: rgb(197, 196, 196);
+    border: transparent;
+    border-radius: 20px;
+}
+#first{
+    background-color:lightcyan;
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    display: grid;
+    place-items: center;
+}
+.status{
+    margin-top: 5px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+#appoinments_for_today{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <script type="module" src="js/booking.js"></script>
+    <script type="module" src="js/validation.js"></script>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/booking.css">
+    
+</head>
+<body class="bg-dark main py-4">
+   <form action="" class="sm-container-fluid form">
+    <h2 class="text-success"><b>Welcome</b></h2>
+    <p  style="text-align: center;">Please fill out the details before booking</p>
+
+    <div class="input-group" >
+    <label for="name" class="form-label">Patient Name :</label> <br>
+    <input type="text" id="name" class="form-control" placeholder="enter your name" > 
+    </div><br>
+
+    <div class="d-flex gap-2">
+    <div >
+    <label for="name" class="form-label">Age :</label> <br>
+    <input type="number" class="form-control" id="age"  maxlength="3" max="120" placeholder="enter your age">
+    </div>
+
+    <div>
+    <label for="gender" class="form-label">gender :</label> <br>
+   <select name="gender" id="gender" class="form-select" >
+    <option value="">select you gender</option>
+    <option value="male">male</option>
+    <option value="female">female</option>
+    <option value="others">others</option>
+
+   </select>
+    </div>
+    </div> <br>
+
+    <div >
+    <label for="phone" class="form-label">Phone Number :</label> <br>
+    <input type="text" id="phone" class="form-control" maxlength="10" pattern=[0-9]{10}  oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10)" placeholder="enter your Phone Number">
+    </div><br>
+
+    <div>
+        <label for="email" class="form-label">Email :</label>
+        <input type="email" class="form-control h-5" id="email" placeholder="enter your email">
+    </div><br>
+
+    <div>
+        <label for="" class="form-label">Select Doctor</label>
+    <select name="doctords" id="doctorsname" class="form-select" >
+    </select> <br>
+    </div>
+
+   <div id="textarea"></div>
+   <br>
+
+   <div id="datediv">
+    
+   </div> <br>
+   
+   <div id="timediv">
+     
+   </div> <br>
+   
+
+   <button id="button" type="button" class="bg-dark text-white border-1">Submit</button>
+   </form>
+</body>
+</html>

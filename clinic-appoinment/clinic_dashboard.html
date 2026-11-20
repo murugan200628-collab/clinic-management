@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/clinic_dashboard.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script type="module" src="js/dashboard.js"></script>
+</head>
+<body id="body">
+   
+        <div id="tittle">
+            <h2 style="font-family: 'Times New Roman', Times, serif; font-size: 50px;"><b>Clinic Dashboard</b></h2>
+           <div class="d-flex gap-3"> 
+           <a href="login.html"> <button class="btn btn-success"> Admin login</button></a>
+            <p class="px-3" id="todays_date"></p>
+        </div>
+        </div>
+    
+    <br>
+    <div id="appoinment_details">
+        <div class="box bg-white ">
+            <p>Totel Appoinments</p>
+            <h1 id="doctorscount"></h1>
+        </div>
+        <div class="box" style="background-color: darkslategray;">
+            <p class="text-white" >Todays Appoinment</p>
+            <h1 class="text-white" id="appoinment"></h1>
+        </div>
+        <div class="box" style="background-color: papayawhip;">
+            <p >Pending Appoinment</p>
+            <h1 id="status"></h1>
+        </div>
+    </div>
+    <br>
+    <div id="today_appoinmnt">
+           <div class="d-flex justify-content-between ">
+            <div>
+            <h3 style="font-family: 'Times New Roman', Times, serif;"><b>Today's Appoinmnts</b></h3>
+           </div>
+           <div class="d-flex gap-2">
+            <button class="btns px-3" id="All"></button>
+            <button class="btns px-3" id="confirmed_app"></button>
+            <button class="btns px-3" id="pending_app"></button>
+            <button class="btns px-3" id="completed_app"></button>
+           </div>
+           </div>
+           <div id="appoinments_for_today" >
+            
+           </div>
+    </div>
+</body>
+</html>
