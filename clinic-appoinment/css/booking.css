@@ -70,3 +70,11 @@ form h2{
     font-size: medium;
     margin-left: 25%;
  }
+ @media (max-width: 600px){
+    .form{
+    padding: 20px;
+    width: 100%;
+    background-color: aliceblue;
+    /* text-align: center; */
+}
+ }
