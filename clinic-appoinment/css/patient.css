@@ -1,76 +1,132 @@
-#main{
+
+#main {
     background-color: #f6faf9;
+    margin: 0;
 }
-nav{
-    
+
+
+#main nav {
     display: flex;
+    flex-wrap: wrap;               
     align-items: center;
-    justify-content: space-around;
-    gap: 20px;
-    padding: 20px;
-    width: 100vw;
-    position: fixed;
-    top: 0%;
-    left: 0%;
-    background-color:teal;
+    justify-content: space-between;
+    gap: 12px 20px;
+    padding: 15px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    position: sticky;              
+    top: 0;
+    z-index: 100;
+    background-color: teal;
 }
-nav input{
+
+#main nav input {
     height: 40px;
-    width: 40%;
-    border: transparent;
+    flex: 1 1 250px;               
+    max-width: 500px;
+    border: none;
     padding-left: 20px;
     border-radius: 20px;
     background-color: rgb(224, 224, 224);
-
-}
-nav button{
-    height: 40px;
-    padding: 0px 10px 0px 10px;
-    border-radius: 20px;
-    border: transparent; 
-    background-color: rgba(255,255,255,.15) ;
-    color: white;
 }
 
-#doctorcard{
+
+#main #doctorcard{
     display: grid;
-   grid-template-columns: 1fr 1fr 1fr 1fr; 
-   margin-left: 50px;
-   margin-top: 100px;
-   row-gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(250px,1fr)) ;
+    padding: 20px;
+    gap: 20px;
+    justify-items: center;
 }
-.doctors1{
 
-width: 250px;
-border-radius: 20px;
-border-top-left-radius: 0;
-border: 1px solid #bcdef5;
-text-align: center;
-line-height: 10px;
-transition: 0.3s;
-padding: 10px;
+
+
+#main .nav-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
-.bookingButton{
+
+#main nav button {
+    height: 40px;
+    padding: 0 14px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgba(255, 255, 255, .15);
+    color: white;
+    cursor: pointer;
+}
+
+#main .doctors1 {
+    width: 100%;
+    max-width: 280px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    border-top-left-radius: 0;
+    border: 1px solid #bcdef5;
+    text-align: center;
+    padding: 10px;
+    background-color: white;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#main .doctors1:hover {
+    transform: translateY(-8px);  
+    box-shadow: 0 8px 20px rgba(0, 128, 128, 0.15);
+}
+
+#main .image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;            
+    border-top-right-radius: 20px;
+}
+
+#main .doctors1 h3 {
+    margin: 10px 0;
+}
+
+#main .doctors1 p {
+    color: teal;
+    font-size: medium;
+    margin: 8px 0;
+}
+
+.bookingButton {
     background-color: teal;
     color: white;
     border-radius: 10px;
     width: 100%;
     height: 40px;
 }
-.image{
-    border-top-right-radius: 20px;
-    height: 250px;
-    width: 250px;
-    
-}
-.doctors1 h3{
-  
-}
-.doctors1 p{
-    color: teal;
-    font-size: medium;
-}
 
-.doctors1:hover{
-    margin-top: -10px;
+/* ---------- MOBILE ---------- */
+@media (max-width: 600px) {
+    #main nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #main nav input {
+        max-width: none;
+        flex: none;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #main .nav-buttons {
+        justify-content: center;
+    }
+
+    #main #doctorcard {
+        grid-template-columns: 1fr;   
+    }
+
+    #main .doctors1 {
+        max-width: 100%;
+    }
+
+    #main .image {
+        height: 220px;
+    }
 }
