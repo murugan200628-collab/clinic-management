@@ -4,6 +4,7 @@
 }
 #tittle{
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: end;
 }
@@ -27,7 +28,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
-    height: 200px;
+  
     
 }
 #today_appoinmnt{
@@ -40,6 +41,7 @@
 }
 #one{
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     background-color: gainsboro;
@@ -73,4 +75,24 @@
     display: flex;
     flex-direction: column;
     gap: 20px;
+}
+@media (max-width: 570px){
+    #body{
+    padding: 40px;
+    background-color: whitesmoke;
+}
+    #body #appoinment_details{
+        display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    
+    }
+    #body #today_appoinmnt{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    }
 }
