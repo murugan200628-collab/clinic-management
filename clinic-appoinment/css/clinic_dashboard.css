@@ -95,4 +95,8 @@
     flex-direction: column;
     gap: 10px;
     }
+    .box-x{
+        display: flex;
+        flex-wrap: wrap !important; 
+    }
 }
