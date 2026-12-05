@@ -89,9 +89,10 @@
     }
     #body #today_appoinmnt{
     padding: 20px;
+    border-radius: 20px;
+    background-color: white;
     display: flex;
-    flex-wrap: wrap;
-    
+    flex-direction: column;
     gap: 10px;
     }
 }
