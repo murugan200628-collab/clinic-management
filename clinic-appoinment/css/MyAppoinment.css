@@ -45,3 +45,18 @@
     top: 10%;
     left: 90%;
 }
+@media (max-width:576px){
+    #main{
+        padding: 20px;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    background-color: teal;
+}
+#box{
+width: stretch;
+}
+#box1{
+    width: stretch;
+}
+}
