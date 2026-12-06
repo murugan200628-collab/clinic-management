@@ -15,7 +15,7 @@ let tabel = document.querySelector("table");
 main()
 function main(){
     tabel.innerHTML = `
-        <tr>
+        <tr id="heading">
             <th>ID</th>
             <th>Patient</th>
             <th>Doctor</th>
@@ -25,7 +25,7 @@ function main(){
         </tr>
         ${patient.map((x)=>{
             return`
-             <tr data-patientno=${x.patientno} >
+             <tr data-patientno=${x.patientno} class="data">
             <td>${x.patientno}</td>
             <td>${x.patientname}</td>
             <td>DR.${x.doctor}</td>
@@ -58,7 +58,7 @@ function filterpatient(){
 
     
     tabel.innerHTML = `
-     <tr>
+     <tr id="heading">
             <th>ID</th>
             <th>Patient</th>
             <th>Doctor</th>
@@ -73,7 +73,7 @@ function filterpatient(){
        (status.value === "" || x.status.includes(status.value))
     ).map((x)=>{
          return`
-             <tr data-patientno=${x.patientno} >
+             <tr data-patientno=${x.patientno} class="data">
             <td>${x.patientno}</td>
             <td>${x.patientname}</td>
             <td>DR.${x.doctor}</td>
