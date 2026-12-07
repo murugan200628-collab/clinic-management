@@ -18,12 +18,13 @@ doctorcard.innerHTML = doctors.map((doctordetails)=>{
 let button = document.getElementById("button");
 button.addEventListener("click",()=>{
         
-        window.open("appoinment.html")
+        // window.open()
+    window.location.href ="appoinment.html"
         
     })
     let myAppoinment = document.getElementById("myAppoinment")
     myAppoinment.addEventListener("click",()=>{
-        window.open("myappoinment.html")
+        window.location.href ="myappoinment.html"
     })
 
 
