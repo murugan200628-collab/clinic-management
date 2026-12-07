@@ -194,6 +194,7 @@ function confirmAppoinment(){
 `;
 let confirmbutton = document.querySelector(".confirm_button")
         confirmbutton.addEventListener("click",()=>{
+            confirmbutton.disabled = true;
             let today = new Date();
             let totelpatient = localStorage.getItem("lastPatient");
             let lastid = Number(totelpatient)+1;
@@ -207,7 +208,7 @@ let confirmbutton = document.querySelector(".confirm_button")
             confirm("Patient ID "+patientID);
             localStorage.setItem("appoinmentarray",JSON.stringify(appoinments))
             localStorage.setItem("forPatient",JSON.stringify(patient))
-            window.close("appoinment.html")
+            window.history.back();
            
             
         })
