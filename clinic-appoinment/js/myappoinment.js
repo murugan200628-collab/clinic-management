@@ -131,6 +131,7 @@ function login(){
         }
         setTimeout(()=>{
             window.close("myappoinment.html")
+            
         },3000)
         
     }  
