@@ -48,6 +48,7 @@
 }
 .button{
     background-color: black;
+    width:stretch;
 }
 
 @media(max-width: 576px){
